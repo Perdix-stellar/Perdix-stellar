@@ -1,5 +1,7 @@
 # Perdix
 
+**Founder and Project Maintainer:** Okikijesu Joseph Ajayi
+
 [![Prime Agent CI](https://github.com/realjosephajayi/Perdix-stellar/actions/workflows/ci-prime-agent.yml/badge.svg)](https://github.com/realjosephajayi/Perdix-stellar/actions/workflows/ci-prime-agent.yml)
 
 [Contributing Guide](CONTRIBUTING.md)

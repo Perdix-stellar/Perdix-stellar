@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "perdix-agent"
 version = "0.1.0"
+authors = [{ name = "Okikijesu Joseph Ajayi" }]
 description = "Prime Agent CLI for Perdix — autonomous GTM agents on Stellar"
 requires-python = ">=3.10"
 dependencies = [

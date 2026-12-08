@@ -14,6 +14,7 @@ const ruthie = Ruthie({
 export const metadata: Metadata = {
   title: "Perdix",
   description: "The operating system for autonomous AI agents on Stellar",
+  authors: [{ name: "Okikijesu Joseph Ajayi" }],
 };
 
 export default function RootLayout({

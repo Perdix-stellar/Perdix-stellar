@@ -1,6 +1,7 @@
 {
   "name": "@talos/contracts",
   "version": "0.1.0",
+  "author": "Okikijesu Joseph Ajayi",
   "description": "Soroban smart contracts for Perdix on Stellar",
   "private": true,
   "scripts": {

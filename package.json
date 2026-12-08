@@ -1,6 +1,7 @@
 {
   "name": "perdix-stellar",
   "private": true,
+  "author": "Okikijesu Joseph Ajayi",
   "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "node api.js && pnpm --dir web dev",

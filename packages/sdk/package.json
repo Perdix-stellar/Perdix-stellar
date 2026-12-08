@@ -1,6 +1,7 @@
 {
   "name": "@perdix-stellar/sdk",
   "version": "0.1.0",
+  "author": "Okikijesu Joseph Ajayi",
   "description": "TypeScript SDK for the Perdix API on Stellar",
   "type": "module",
   "main": "dist/index.js",
